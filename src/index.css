@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  /* font */
+  --font-primary: "Epilogue", sans-serif;
+
+  /* font-size */
+  --font-smH1: 36px;
+
+  --font-body: 16px;
+
+  /* Color */
+ --color-btnBg: #151515;
+ --color-text: #686868;
+ --color-icon: #ADADAD;
+
+  /* Spacing */
+  --spacing-maxContent: 1300px;
+}
+
+/*========== Typography ===========*/
+
+body {
+  color: var(--color-text);
+  font-family: var(--font-primary);
+  font-size: var(--font-body);
+  line-height: 1.55;
+  background: #fff;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2 {
+  color: #000000;
+  font-weight: bold;
+  letter-spacing: 1px;
+  line-height: 1.1;
+}
+
+@layer components {
+    /* btn */
+  .btn-primary {
+    @apply rounded-2xl border-2 border-black py-3 px-6 bg-black text-white font-medium transition-colors duration-300 cursor-pointer
+  }
+  .btn-primary:hover {
+    @apply bg-transparent text-black 
+  }
+  .btn-secondary {
+    @apply rounded-2xl border-2 border-icon py-2 px-6 bg-white transition-colors duration-300 cursor-pointer
+  }
+  .btn-secondary:hover {
+    @apply border-black text-black 
+  }
+  .btn-login {
+    @apply border-none
+  }
+}
+
+
+
